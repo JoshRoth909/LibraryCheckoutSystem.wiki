@@ -1,4 +1,4 @@
-# User Story
+# User Stories
 
 **Create a system that allows a user to check-in and check-out books**
 
