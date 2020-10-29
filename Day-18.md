@@ -17,8 +17,12 @@
 
 1. User (Has books)
 2. Books (The Item Being Checked out or returned)
-4. Cart (Contains the books the USER has selected)
-5. 
+3. Cart (Contains the books the USER has selected)
+
+
+
+
+#Schema 
 
 
 
